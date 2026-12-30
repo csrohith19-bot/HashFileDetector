@@ -1,0 +1,14 @@
+# Compiled Java output
+out/
+*.class
+*.jar
+hs_err_pid*.log
+
+# Runtime baseline snapshot (contains local machine path)
+baseline.txt
+
+# VS Code and Windows/macOS clutter
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
